@@ -1,0 +1,196 @@
+body {
+  margin: 0;
+  font-family: "Cinzel Decorative", serif;
+  color: #e8f8f5;
+  background-color: #0c1b1b;
+  background-size: cover;
+  background-attachment: fixed;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  list-style: none;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 15px;
+  margin: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #9ee6cf;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #b6ff00;
+}
+
+/*  ACCUEIL */
+
+.accueil {
+  text-align: center;
+  padding: 120px 20px;
+  background-size: cover;
+  background-position: center;
+}
+
+.accueil h1 {
+  font-size: 4em;
+  margin-bottom: 0.3em;
+  color: #a3ffd6;
+}
+
+.slogan {
+  font-style: italic;
+  font-size: 1.5em;
+  opacity: 0;
+  animation: apparition 3s ease-in-out forwards;
+}
+
+@keyframes apparition {
+  to {
+    opacity: 1;
+  }
+}
+
+/*  Decouverte  */
+
+.decouverte section {
+  padding: 40px;
+  margin: 20px;
+  border-radius: 10px;
+}
+
+#clairiere {
+  background-color: rgba(20, 40, 20, 0.6);
+}
+
+#lac {
+  background-color: rgba(10, 30, 40, 0.6);
+}
+
+#racines {
+  background-color: rgba(30, 20, 40, 0.6);
+}
+
+.animation-lumiere {
+  width: 100px;
+  height: 10px;
+  background: linear-gradient( #fff, #9ee6cf);
+  animation: mouvement 3s infinite linear;
+}
+
+@keyframes mouvement {
+  0% {
+    transform: translateX(0);
+    opacity: 0.5;
+  }
+
+  50% {
+    transform: translateX(100px);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateX(0);
+    opacity: 0.5;
+  }
+}
+
+/*  Galerie */
+.galerie h1 {
+  text-align: center;
+  margin-top: 30px;
+  color: #a3ffd6;
+}
+
+.galerie h2 {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.grille {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  padding: 30px;
+}
+
+.grille img {
+  width: 100%;
+  border-radius: 8px;
+  height: 300px;
+  object-fit: cover;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.grille img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #9ee6cf;
+}
+
+/*  CONTACT  */
+
+.contact {
+  text-align: center;
+  padding: 40px;
+}
+
+.icones img {
+  width: 60px;
+  margin: 20px;
+  transition: transform 0.3s;
+  background-color: white;
+  border-radius: 10px;
+}
+
+.icones img:hover {
+  transform: scale(1.2);
+}
+
+/* Étoile filante */
+
+#etoile {
+  margin-top: 50px;
+  animation: etoileFilante 5s infinite ease-in-out, couleurchange 5s;
+}
+
+@keyframes etoileFilante {
+ from { transform: translateX(0);}
+ to { transform: translateX(520px);}
+}
+
+@keyframes couleurchange {
+  0% { fill: #b6ff00;}
+  50% { fill: #e8f8f5;}
+  100% {fill: aquamarine;}
+}
+
+/* PIED DE PAGE  */
+
+footer {
+  margin-top: auto;
+  background: rgba(0, 0, 0, 0.6);
+  text-align: center;
+  padding: 10px;
+  font-size: 0.9em;
+}
+
+/* Pour la partie RESPONSIVE du site */
+
+@media (max-width: 700px) {
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .grille {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+/*Derley Redford Alix, 20030901 et Adam Ibrahim*/
